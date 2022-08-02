@@ -1,0 +1,1 @@
+This page covers general python notes and tid-bits that I find interesting.
